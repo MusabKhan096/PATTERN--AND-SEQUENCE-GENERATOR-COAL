@@ -5,7 +5,7 @@ include 'win32a.inc'
 
 ; ==============================================================================
 ; PROJECT: Pattern and Sequence Generator
-; DEVELOPER: Ali Abbas Qazi, MUSAIB KHAN, AMEER KHAN
+; DEVELOPERS: Musaib Khan, Ali Abbas Qazi, Muhammad Ameer Khan
 ; ==============================================================================
 
 section '.text' code readable executable
@@ -268,9 +268,9 @@ section '.data' data readable writeable
     cls_cmd     db 'cls', 0
     color_cmd   db 'color 0A', 0
 
-    header      db 10, '============================================'
-                db 10, '  PATTERN & SEQUENCE GENERATOR'
-                db 10, '============================================', 10, 0
+    header      db 10, '================================================'
+                db 10, '          PATTERN & SEQUENCE GENERATOR          '
+                db 10, '================================================', 10, 0
 
     menu_str    db 10, ' --- GEOMETRIC PATTERNS ---'
                 db 10, ' [1] Standard Triangle'
@@ -285,7 +285,7 @@ section '.data' data readable writeable
                 db 10, ' [8] Odd Number Cascade (1, 13, 135)'
                 db 10, ' '
                 db 10, ' [9] Exit Program'
-                db 10, '--------------------------------------------'
+                db 10, '------------------------------------------------'
                 db 10, ' Select an Operation: ', 0
 
     prompt_size db 10, ' Enter Size (1-9): ', 0
@@ -304,18 +304,18 @@ section '.data' data readable writeable
     ; ------------------------------------------------------------------
     credits_msg db 10
                 db 10, '  +----------------------------------------------+'
-                db 10, '  ¦         THANK YOU FOR USING                  ¦'
-                db 10, '  ¦      PATTERN & SEQUENCE GENERATOR            ¦'
-                db 10, '  ¦----------------------------------------------¦'
-                db 10, '  ¦                                              ¦'
-                db 10, '  ¦             DEVELOPED BY:                    ¦'
-                db 10, '  ¦                                              ¦'
-                db 10, '  ¦   >> Ali Abbas Qazi      (24-CyS-050)        ¦'
-                db 10, '  ¦   >> Musaib Khan         (24-CyS-036)        ¦'
-                db 10, '  ¦   >> Ameer Khan          (24-CyS-062)        ¦'
-                db 10, '  ¦                                              ¦'
-                db 10, '  ¦----------------------------------------------¦'
-                db 10, '  ¦      Written in x86 Assembly (FASM)          ¦'
+                db 10, '  Â¦             THANK YOU FOR USING              Â¦'
+                db 10, '  Â¦         PATTERN & SEQUENCE GENERATOR         Â¦'
+                db 10, '  Â¦----------------------------------------------Â¦'
+                db 10, '  Â¦                                              Â¦'
+                db 10, '  Â¦                DEVELOPED BY:                 Â¦'
+                db 10, '  Â¦                                              Â¦'
+                db 10, '  Â¦   >> Musaib Khan         (24-CyS-036)        Â¦'
+                db 10, '  Â¦   >> Ali Abbas Qazi      (24-CyS-050)        Â¦'
+                db 10, '  Â¦   >> Muhammad Ameer Khan (24-CyS-062)        Â¦'
+                db 10, '  Â¦                                              Â¦'
+                db 10, '  Â¦----------------------------------------------Â¦'
+                db 10, '  Â¦        Written in x86 Assembly (FASM)        Â¦'
                 db 10, '  +----------------------------------------------+'
                 db 10
                 db 10, '  Press any key to close...', 10, 0
